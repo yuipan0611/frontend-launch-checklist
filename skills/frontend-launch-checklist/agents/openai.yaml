@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端網站上線檢查"
+  short_description: "檢查隱私、收費、無障礙、版面、導覽與效能，逐項回報證據"
+  default_prompt: "請用 $frontend-launch-checklist 審查這個網站。先列出最影響使用者的問題，再逐項附上證據、修正建議與複驗方式。"
